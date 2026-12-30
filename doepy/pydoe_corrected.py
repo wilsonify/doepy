@@ -421,7 +421,7 @@ from pyDOE.doe_star import star
 from pyDOE.doe_union import union
 from pyDOE.doe_repeat_center import repeat_center
 
-__all__ = ["ccdesign"]
+__all__ = ["ccdesign_corrected"]
 
 
 def ccdesign_corrected(n, center=(4, 4), alpha="orthogonal", face="circumscribed"):
